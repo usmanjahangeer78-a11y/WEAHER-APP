@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunny Weather</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Sunny Weather</h1>
+      <button id="unitBtn" class="unit" type="button" aria-label="Switch between Celsius and Fahrenheit">°C</button>
+    </header>
+
+    <div class="search">
+      <input id="cityInput" type="text" placeholder="Search a city" aria-label="City name" autocomplete="off">
+      <button id="searchBtn" type="button">Search</button>
+      <button id="locBtn" type="button" class="loc" aria-label="Use my location">📍</button>
+    </div>
+
+    <p id="message" class="message" role="status">Search for a city to see its weather.</p>
+
+    <section id="current" class="current hidden">
+      <div class="current-main">
+        <div>
+          <h2 id="place"></h2>
+          <p id="desc" class="desc"></p>
+        </div>
+        <div id="icon" class="icon" aria-hidden="true"></div>
+      </div>
+      <div id="temp" class="temp"></div>
+
+      <div class="stats">
+        <div class="stat s-pink"><span>Feels like</span><strong id="feels"></strong></div>
+        <div class="stat s-blue"><span>Humidity</span><strong id="humidity"></strong></div>
+        <div class="stat s-mint"><span>Wind</span><strong id="wind"></strong></div>
+      </div>
+    </section>
+
+    <section id="forecastWrap" class="hidden">
+      <h3>Next 5 days</h3>
+      <div id="forecast" class="forecast"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
